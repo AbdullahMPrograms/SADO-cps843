@@ -1,0 +1,20 @@
+# --- environments and generated folders ---
+# These are hidden from the VS Code Explorer too; see .vscode/settings.json
+.venv*/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.cache/
+
+# --- editor ---
+.vscode/
+
+# --- data: large, licensed, or regenerable. Never commit. ---
+# One folder for everything that is not source code (layout: sado/paths.py):
+#   data/datasets     KITTI footage and lane labels   (licensed)
+#   data/models       network weights
+#   data/third_party  upstream source code, reference only
+#   data/outputs      videos, logs, images, reports   (made again by the scripts)
+data/
